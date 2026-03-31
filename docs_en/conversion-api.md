@@ -1,5 +1,5 @@
 # Conversion API  
-Yahoo! JAPAN Ads Search Ads Conversion API
+LY Ads Search Ads Conversion API
 
 In case there are any discrepancies between the Japanese and English references, the Japanese version shall be considered correct.
 
