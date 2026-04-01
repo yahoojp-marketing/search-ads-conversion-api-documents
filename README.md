@@ -2,13 +2,13 @@
 
 ## 日本語
 
-Yahoo!広告（検索広告） におけるコンバージョンAPIのドキュメントです。
+LINEヤフー広告（検索広告） におけるコンバージョンAPIのドキュメントです。
 
 - [Conversion API](docs_ja/conversion-api.md)
 - [ConversionAPIタグ（サーバーサイドGoogleタグマネージャー用）](docs_ja/conversion-api-tag.md)
 
 ## English
-API Reference for Yahoo! JAPAN Ads Search Ads Conversion API.
+API Reference for LY Ads Search Ads Conversion API.
 
 In case there are any discrepancies between the Japanese and English references, the Japanese version shall be considered correct.
 

@@ -1,5 +1,5 @@
 # Conversion API
-Yahoo!広告 検索広告 コンバージョン計測API
+LINEヤフー広告 検索広告 コンバージョン計測API
 
 ## 仕様
 ### サーバ

@@ -1,6 +1,6 @@
-# Yahoo!広告（検索広告） ConversionAPIタグ（サーバーサイドGoogleタグマネージャー用）
+# LINEヤフー広告（検索広告） ConversionAPIタグ（サーバーサイドGoogleタグマネージャー用）
 
-本ドキュメントでは [サーバーサイドGoogleタグマネージャー](https://developers.google.com/tag-platform/tag-manager/server-side) のコミュニティテンプレートギャラリーから「Yahoo!広告（検索広告）
+本ドキュメントでは [サーバーサイドGoogleタグマネージャー](https://developers.google.com/tag-platform/tag-manager/server-side) のコミュニティテンプレートギャラリーから「LINEヤフー広告（検索広告）
 ConversionAPIタグ」を利用してウェブページコンバージョンを実施する手順を示します。
 
 ConversionAPI の詳細については [こちらのドキュメント](./conversion-api.md) をご参照ください。
@@ -12,7 +12,7 @@ ConversionAPI の詳細については [こちらのドキュメント](./conver
 [Googleタグマネージャー](https://developers.google.com/tag-platform/tag-manager) はGoogle社が提供するタグ管理システムです。  
 [サーバーサイドGoogleタグマネージャー](https://developers.google.com/tag-platform/tag-manager/server-side) ではタグの処理が Google Cloud 等のプラットフォーム上のコンテナで実行されます。
 
-Yahoo!広告（検索広告） ConversionAPIタグ では サーバーサイドGoogleタグマネージャー のコンテナに送信されたコンバージョンデータを収集しConversionAPIにリクエストすることでYahoo!広告（検索広告）へのコンバージョン測定を実施します。
+LINEヤフー広告（検索広告） ConversionAPIタグ では サーバーサイドGoogleタグマネージャー のコンテナに送信されたコンバージョンデータを収集しConversionAPIにリクエストすることでLINEヤフー広告（検索広告）へのコンバージョン測定を実施します。
 
 以下のセットアップを実施してください。
 
@@ -21,17 +21,17 @@ Yahoo!広告（検索広告） ConversionAPIタグ では サーバーサイドG
 
 ### 準備2: Conversion API
 
-「Yahoo!広告（検索広告） ConversionAPIタグ」ではConversion APIを利用します。
-[Yahoo!広告ヘルプ](https://ads-help.yahoo-net.jp/s/article/H000055709?language=ja) および [Conversion APIのドキュメント](./conversion-api.md) をご確認の上、以下をご用意ください。
+「LINEヤフー広告（検索広告） ConversionAPIタグ」ではConversion APIを利用します。
+[LINEヤフー広告ヘルプ](https://ads-help.yahoo-net.jp/s/article/H000055709?language=ja) および [Conversion APIのドキュメント](./conversion-api.md) をご確認の上、以下をご用意ください。
 
 - Client ID
 - ConversionAPI用のリクエストパラメータ
 
-## セットアップ: Yahoo!広告（検索広告） ConversionAPIタグ
+## セットアップ: LINEヤフー広告（検索広告） ConversionAPIタグ
 
 ### セットアップ1: 変数の設定
 
-本セクションでは「Yahoo!広告（検索広告） ConversionAPIタグ」の入力値として設定するための変数を定義します。    
+本セクションでは「LINEヤフー広告（検索広告） ConversionAPIタグ」の入力値として設定するための変数を定義します。    
 変数については [こちら](https://support.google.com/tagmanager/topic/7683268) をご確認ください。
 
 一例として「クエリパラメータ `buy_time` の値を変数 `cv_event_time` として登録する」例を示します。
@@ -44,12 +44,12 @@ Yahoo!広告（検索広告） ConversionAPIタグ では サーバーサイドG
 
 ### セットアップ2: タグの設定
 
-本セクションでは「Yahoo!広告（検索広告） ConversionAPIタグ」のパラメータと配信トリガーを設定します。
+本セクションでは「LINEヤフー広告（検索広告） ConversionAPIタグ」のパラメータと配信トリガーを設定します。
 
 1. サーバーサイドGoogleタグマネージャーでタグを設定するコンテナのワークスペースを開きます。
 2. サイドメニューの「タグ」を選択し、「新規」ボタンからタグの新規追加画面を開きます。
 3. 「タグの設定」を選択し、「コミュニティ テンプレート ギャラリーでタグタイプをさらに見つけましょう」を選択します。
-4. 一覧から「Yahoo!広告（検索広告） ConversionAPIタグ」を選択します。
+4. 一覧から「LINEヤフー広告（検索広告） ConversionAPIタグ」を選択します。
 5. ConversionAPIにリクエストする際の各種パラメータを固定値および変数で設定します。
     - 「アプリケーションID (ClientID)	」 には「準備2」で取得した Client ID を固定値で入力してください。
     - その他のパラメータは必要に応じて固定値および変数で設定してください。
@@ -62,13 +62,13 @@ Yahoo!広告（検索広告） ConversionAPIタグ では サーバーサイドG
 プレビューについては [こちら](https://developers.google.com/tag-platform/tag-manager/server-side/debug) をご確認ください。  
 以下の点をご確認いただくとスムーズに動作確認が実施可能です。
 
-1. 「タグ」タブの「配信されたタグ」に「Yahoo!広告（検索広告） ConversionAPIタグ」を利用したタグが存在する
+1. 「タグ」タブの「配信されたタグ」に「LINEヤフー広告（検索広告） ConversionAPIタグ」を利用したタグが存在する
 2. 上記を選択すると表示される「タグの詳細」の「サーバーからのHTTP送信リクエスト」を選択し、以下を確認する
     - 想定したリクエストがConversionAPIに送信されている
     - レスポンスのステータスコードが200になっている
 3. 「コンソール」タブのログメッセージに `success. status: 200` のログが出力されている
 
-## Yahoo!広告（検索広告） ConversionAPIタグ の動作について
+## LINEヤフー広告（検索広告） ConversionAPIタグ の動作について
 
 タグ発火時、ConversionAPIへのリクエストは「セットアップ2」で入力した値が反映されます。  
 一部のパラメータではセットアップ2の入力値がない場合や無効な値の場合は、以下の表「予備入力値」の取得を試行します。
